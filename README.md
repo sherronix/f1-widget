@@ -1,3 +1,4 @@
+![F1 Widget](screenshot.jpg)
 🏎️ F1 Widget
 
 A Formula 1 schedule widget for iPhone, built with Scriptable.
